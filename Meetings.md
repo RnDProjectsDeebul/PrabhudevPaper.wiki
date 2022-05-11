@@ -1,0 +1,14 @@
+# 04 - 05 - 2022 Wednesday
+
+* Discussed research questions
+* Decided the publication which is ECCV for Adversarial Robustness
+* Decided about the datasets which we will be working on namely, traffic sign, VGGface and Imagenette
+
+To do
+* Create table to see what experiments are remaining
+* Think how to visualize the results
+* Get ECCV paper format and add research questions to it
+
+![RndPaper_ meeting_discussion_04-05-2022](https://user-images.githubusercontent.com/64201170/167846932-2b6a22e0-b905-4679-8426-6534626fe879.jpeg)
+
+
