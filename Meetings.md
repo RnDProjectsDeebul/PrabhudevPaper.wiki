@@ -11,4 +11,5 @@ To do
 
 ![RndPaper_ meeting_discussion_04-05-2022](https://user-images.githubusercontent.com/64201170/167846932-2b6a22e0-b905-4679-8426-6534626fe879.jpeg)
 
-
+# 11 - 05 -2022 Wednesday
+* Discussed about visualization of both abstention class result and uncertainty estimation result
