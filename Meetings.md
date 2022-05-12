@@ -13,3 +13,6 @@ To do
 
 # 11 - 05 -2022 Wednesday
 * Discussed about visualization of both abstention class result and uncertainty estimation result
+
+To do
+* Could not discuss about models so one more meeting on 12 - 05 - 2022
