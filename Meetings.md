@@ -1,4 +1,4 @@
-12 - 05 - 2022 Thrusday
+# 12 - 05 - 2022 Thrusday
 
 * Discussed about Deep learning models and decided to go with one model
 * Calculated number of experiments to be done
