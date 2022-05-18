@@ -1,3 +1,8 @@
+# 18 - 05 - 2022 Wednesday
+
+* Discussed about paper, idea about what and why question?
+* Cleared evidential uncertainty error ie., replaced lenet model with resnet18
+
 # 12 - 05 - 2022 Thrusday
 
 * Discussed about Deep learning models and decided to go with one model
@@ -11,7 +16,7 @@ To do
 * Update what is done every 2 days through mail
 * 30 days remaining to complete all experiments
 
-# 11 - 05 -2022 Wednesday
+# 11 - 05 - 2022 Wednesday
 * Discussed about visualization of both abstention class result and uncertainty estimation result
 
 To do
