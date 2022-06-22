@@ -4,7 +4,6 @@
 
          1. Can uncertainty methods detect adversarial patch attacks?
               1.1 Evidential
-             
               1.2 Dropout
               1.3 Ensemble
          2. Do adversarial training improve defense (tolerance)?
