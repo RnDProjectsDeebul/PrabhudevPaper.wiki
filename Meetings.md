@@ -1,3 +1,9 @@
+# 08 - 06 - 2022 Wednesday
+
+* Discussed about ensemble and dropout uncertainty estimation
+* Code for both was searched
+* Asked to try the code
+
 # 18 - 05 - 2022 Wednesday
 
 * Discussed about paper, idea about what and why question?
